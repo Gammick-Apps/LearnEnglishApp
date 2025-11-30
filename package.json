@@ -14,8 +14,8 @@
   "author": "Efrat Malka",
   "license": "CC0-1.0",
   "devDependencies": {
-    "electron": "^9.0.0",
-    "electron-builder": "^22.8.0",
+    "electron": "^39.2.4",
+    "electron-builder": "^26.0.12",
     "nodemon": "^2.0.0"
   },
   "dependencies": {
@@ -23,27 +23,27 @@
     "crypto-js": "^4.2.0",
     "jquery": "^3.6.3"
   },
- "build": {
-  "appId": "com.example.accumulatingpoints",
-  "productName": "אינגליש כיף",
-  "directories": {
-    "output": "dist"
-  },
-  "files": [
-    "**/*",
-    "!node_modules/*/{CHANGELOG.md,README.md,README,readme.md,readme}",
-    "!**/*.{map,ts}"
-  ],
-  "extraResources": [
-    "./extraResources/**"
-  ],
-  "nsis": {
-    "oneClick": false,
-    "allowToChangeInstallationDirectory": true,
-    "perMachine": true,
-    "createDesktopShortcut": true,
-    "createStartMenuShortcut": true,
-    "shortcutName": "אינגליש כיף"
+  "build": {
+    "appId": "com.example.accumulatingpoints",
+    "productName": "אינגליש כיף",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "**/*",
+      "!node_modules/*/{CHANGELOG.md,README.md,README,readme.md,readme}",
+      "!**/*.{map,ts}"
+    ],
+    "extraResources": [
+      "./extraResources/**"
+    ],
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "perMachine": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "אינגליש כיף"
+    }
   }
-}
 }
