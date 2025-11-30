@@ -23,9 +23,27 @@
     "crypto-js": "^4.2.0",
     "jquery": "^3.6.3"
   },
-  "build": {
-    "extraResources": [
-      "./extraResources/**"
-    ]
+ "build": {
+  "appId": "com.example.accumulatingpoints",
+  "productName": "אינגליש כיף",
+  "directories": {
+    "output": "dist"
+  },
+  "files": [
+    "**/*",
+    "!node_modules/*/{CHANGELOG.md,README.md,README,readme.md,readme}",
+    "!**/*.{map,ts}"
+  ],
+  "extraResources": [
+    "./extraResources/**"
+  ],
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "perMachine": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "אינגליש כיף"
   }
+}
 }
